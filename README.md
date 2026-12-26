@@ -12,6 +12,10 @@
   Smooth interactions, polished visuals, customizable cards, and persistent stats.
 </p>
 
+<p align="center">
+  <a href="https://spider-solitaire.time2code.dev"><strong>Play online</strong></a>
+</p>
+
 ![Spider Solitaire screenshot](./screenshot.png)
 
 <p align="center">
@@ -78,7 +82,7 @@ This starts `next dev` on `localhost:3000` and opens a native WebView window poi
 ### Build a distributable macOS app & DMG
 
 ```bash
-pnpm tauri:build:mac
+pnpm tauri:bundle-mac
 ```
 
 Artifacts are produced under `src-tauri/target/release/bundle/`:
